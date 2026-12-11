@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34a2f761258ffeb408457b6879d63f9a, type: 3}
+  m_Name: WD_Pistol
+  m_EditorClassIdentifier: 
+  weaponName: Pistol
+  fireMode: 0
+  roundsPerMinute: 400
+  burstCount: 3
+  magazineCapacity: 15
+  startingReserveAmmo: 90
+  startWithChamberedRound: 1
+  projectileSpeed: 60
+  projectileMass: 0.008
+  baseDamage: 25
+  recoilForce: 1.5
+  weaponWeight: 0.9
+  twoHandedRecoilMultiplier: 0.65

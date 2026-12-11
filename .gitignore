@@ -1,0 +1,35 @@
+﻿# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# IDE generated files
+.vs/
+.vscode/
+.idea/
+
+# Generated Unity project files
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Build folders
+[Bb]uild/
+[Bb]uilds/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

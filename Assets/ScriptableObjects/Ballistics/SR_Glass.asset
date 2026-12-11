@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0b77c38b64d82148a3a67de89fdfe75, type: 3}
+  m_Name: SR_Glass
+  m_EditorClassIdentifier: 
+  surfaceName: Glass
+  interaction: 1
+  penetrationResistance: 5
+  damageRetention: 0.85
+  ricochetMaximumAngle: 25
+  ricochetEnergyRetention: 0.5
+  impactEffect: {fileID: 0}
